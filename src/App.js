@@ -1,6 +1,5 @@
 import { useState } from "react";
 import TextField from "./TextField";
-import Footer from "./Footer";
 
 function App() {
   const [name, setName] = useState("");
@@ -40,15 +39,18 @@ function App() {
   return (
     <div>
       <h1>AlmostThere… changes made to header</h1>
+
       <TextField value={name} onChange={handleNameChange} error={error} />
       <input
         type="date"
         value={date}
         onChange={(e) => setDate(e.target.value)}
       />
+
       <button onClick={addEvent}>Add Event</button>
       <button onClick={removeEvent}>Remove Event</button>
       <button onClick={sortEvents}>Sort by Date</button>
+
       <h2>Upcoming Events</h2>
       <ul>
         {events.map((event, i) => (
@@ -57,7 +59,6 @@ function App() {
           </li>
         ))}
       </ul>
-      <Footer />;
     </div>
   );
 }
