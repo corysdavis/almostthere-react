@@ -38,7 +38,7 @@ function App() {
 
   return (
     <div>
-      <h1>AlmostThere…</h1>
+      <h1>AlmostThere… changes made to header</h1>
 
       <TextField value={name} onChange={handleNameChange} error={error} />
       <input
