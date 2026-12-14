@@ -1,5 +1,6 @@
 import { useState } from "react";
 import TextField from "./TextField";
+import EventChart from "./EventChart";
 
 function App() {
   const [name, setName] = useState("");
@@ -23,7 +24,7 @@ function App() {
       setError("Please pick a date.");
       return;
     }
-    setEvents([...events, { name: trimmed, date }]);
+    setEvents([...events, { id: Date.now(), name: trimmed, date }]);
     setName("");
     setDate("");
   }
@@ -37,8 +38,8 @@ function App() {
   }
 
   return (
-    <div>
-      <h1>AlmostThere… changes made to header</h1>
+    <div className="app">
+      <h1>AlmostThere…</h1>
 
       <TextField value={name} onChange={handleNameChange} error={error} />
       <input
@@ -53,12 +54,15 @@ function App() {
 
       <h2>Upcoming Events</h2>
       <ul>
-        {events.map((event, i) => (
-          <li key={i}>
+        {events.map((event) => (
+          <li key={event.id}>
             {event.name} – {event.date}
           </li>
         ))}
       </ul>
+
+      <h2>Days Until Each Event</h2>
+      <EventChart events={events} />
     </div>
   );
 }
