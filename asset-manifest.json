@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cordav7537-project-app/static/css/main.c47d14a5.css",
+    "main.js": "/cordav7537-project-app/static/js/main.3aedfe31.js",
+    "static/js/453.5912a11b.chunk.js": "/cordav7537-project-app/static/js/453.5912a11b.chunk.js",
+    "index.html": "/cordav7537-project-app/index.html",
+    "main.c47d14a5.css.map": "/cordav7537-project-app/static/css/main.c47d14a5.css.map",
+    "main.3aedfe31.js.map": "/cordav7537-project-app/static/js/main.3aedfe31.js.map",
+    "453.5912a11b.chunk.js.map": "/cordav7537-project-app/static/js/453.5912a11b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c47d14a5.css",
+    "static/js/main.3aedfe31.js"
+  ]
+}
